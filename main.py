@@ -1,14 +1,13 @@
-"""Midnight pantry rescue: crisp chickpeas over crusted chilli-garlic rice."""
+"""Midnight pantry rescue: peanut-chilli noodles, silk from noodle water."""
 
 from pathlib import Path
 
-RECIPE_CARD = """Midnight Chilli-Garlic Chickpea Rice (1 hungry cook, 12 minutes)
-Pantry: 200 g cooked rice (or 90 g dry), 240 g tinned chickpeas drained, 1 egg, 2 tbsp oil, 3 garlic cloves sliced, 1 tsp chilli flakes, 1 tsp smoked paprika, 1/2 tsp cumin, 1 tbsp soy sauce, 1 tsp vinegar, 1/2 tsp sugar, pinch of salt.
-1. Pat the chickpeas very dry. Fry in 1 tbsp oil over medium-high heat 5 minutes, shaking once, until crisp at the edges. Season with paprika, cumin and salt; tip onto a plate.
-2. Same pan, remaining oil: garlic and chilli 30 seconds until fragrant, not brown. Add rice, spread flat, leave 2 minutes for a crust, then stir-fry 1 minute.
-3. Push rice aside, crack in the egg, scramble 30 seconds, fold through. Add soy, vinegar and sugar; toss 30 seconds.
-4. Return chickpeas, toss once, eat straight from the pan.
-Pro tip: dry chickpeas plus an undisturbed rice crust give crunch without deep-frying; acid last wakes up tired spices."""
+RECIPE_CARD = """Midnight Peanut-Chilli Noodles (1 hungry cook, 10 minutes)
+Pantry: 100 g spaghetti or any noodles, 40 g peanut butter, 15 g soy sauce, 10 g vinegar, 8 g sugar, 5 g chilli crisp or flakes, 10 g oil, 2 garlic cloves, 80 g frozen peas or sweetcorn, 1 egg (optional).
+1. Boil noodles in salted water until just tender, about 8 minutes; add peas for the last 2. Save 120 g hot noodle water, then drain.
+2. In the warm bowl, whisk peanut butter, soy, vinegar, sugar and chilli with 80 g noodle water until glossy and pourable; add more water a spoon at a time if thick.
+3. Sizzle sliced garlic in oil 30 seconds until golden at the edges. Tip noodles and peas into the sauce, pour garlic oil over, toss 30 seconds until every strand shines. Fry the egg in the same pan and lay it on top.
+Pro tip: starchy noodle water turns peanut butter into silk instead of glue; vinegar last keeps the rich sauce bright at 2 a.m."""
 
 
 def rescue():
@@ -27,5 +26,5 @@ def rescue():
 
 if __name__ == "__main__":
     written = rescue()
-    # Exact ratios, four steps, one pro tip: a tired cook can follow it.
+    # Exact ratios, three steps, one pro tip: a tired cook can follow it.
     print(written, len(RECIPE_CARD), "chars: pantry rescued, no shop trip")
