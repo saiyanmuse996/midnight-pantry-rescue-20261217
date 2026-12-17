@@ -7,7 +7,7 @@ Pantry: 100 g spaghetti or any noodles, 40 g peanut butter, 15 g soy sauce, 10 g
 1. Boil noodles in salted water until just tender, about 8 minutes; add peas for the last 2. Save 120 g hot noodle water, then drain.
 2. In the warm bowl, whisk peanut butter, soy, vinegar, sugar and chilli with 80 g noodle water until glossy and pourable; add more water a spoon at a time if thick.
 3. Sizzle sliced garlic in oil 30 seconds until golden at the edges. Tip noodles and peas into the sauce, pour garlic oil over, toss 30 seconds until every strand shines. Fry the egg in the same pan and lay it on top.
-Pro tip: starchy noodle water turns peanut butter into silk instead of glue; vinegar last keeps the rich sauce bright at 2 a.m."""
+Pro tip: starchy noodle water turns peanut butter into silk instead of glue; a splash of vinegar keeps the rich sauce bright at 2 a.m."""
 
 
 def rescue():
@@ -26,5 +26,5 @@ def rescue():
 
 if __name__ == "__main__":
     written = rescue()
-    # Exact ratios, three steps, one pro tip: a tired cook can follow it.
+    # Exact ratios, three steps, one pro tip: silk sauce, no shop trip.
     print(written, len(RECIPE_CARD), "chars: pantry rescued, no shop trip")
